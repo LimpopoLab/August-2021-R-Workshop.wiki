@@ -16,9 +16,12 @@ Visit the [RStudio](https://www.rstudio.com/products/rstudio/download/#download)
 # Test your Installation
 Open RStudio from the launchpad, applications folder, or start menu.  The RStudio environment consists of a few panes.  The default arrangement is that the file menu is on the lower right, the variable environment is on the upper right, and the left is the console.  The console is sufficient for your test.  As long as you are connected to the internet, you can issue the following command:
 > install.packages("ggplot2")  
+
 This is a package that includes additional plotting tools that will come in very handy.  If that is successful, you will want to install a group of packages called tidyverse.  These will be used in the workshop:  
 > install.packages("tidyverse")  
+
 This may take a few minutes.  After these are installed, try out R as a calculator:
 > 5 + 4  
 > [1] 9  
+
 Notice that the response comes on the next line.  
