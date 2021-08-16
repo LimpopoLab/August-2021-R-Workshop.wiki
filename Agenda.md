@@ -1,8 +1,8 @@
 ## Before Workshop
 - Install R and RStudio  
-- - [video]()
+- - [video](https://youtu.be/8dL-y_1p3Kw)
 - - [additional resource from edx](https://courses.edx.org/courses/UTAustinX/UT.7.01x/3T2014/56c5437b88fa43cf828bff5371c6a924/)
-- - [video]() from last workshop
+- - [video](https://youtu.be/0a6r1dN2CQs) from last workshop
 - Run test.R, as explained in the video, as your assignment
 - - test.R will also install additional packages for R that may take some time to install
 - Download workshop materials from this repository, select "Download ZIP" from the green "code" button on the main, "Code" page
