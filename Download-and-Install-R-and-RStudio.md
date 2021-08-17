@@ -1,6 +1,9 @@
 # Overview  
 R is a great program with lots of flexibility.  It can be used as a standalone programing environment; however, for big projects or when you're learning R, it is best to use it with RStudio.  R is still the engine that drives all of the processing and RStudio is mainly the organizational structure with which you interact in order to keep track of all of your work.  
 
+# Video Instructions  
+Watch the installation on [YouTube](https://youtu.be/8dL-y_1p3Kw).
+
 # Download and Install R
 Visit the [CRAN](https://cloud.r-project.org) site to download R from a nearby server.  Under *Download and Install R*, you will select your operating system (linux, MacOS, or Windows).  This is where your selections change slightly.  
 
