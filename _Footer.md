@@ -1,0 +1,1 @@
+Limpopo Resilience Lab is a collaboration between [University of Venda](https://www.univen.ac.za/), [Duquesne University](https://www.duq.edu), and [Rensselaer Polytechnic Institute](https://www.rpi.edu/).  More information on the [project website](https://www.duq.edu/limpopo).
