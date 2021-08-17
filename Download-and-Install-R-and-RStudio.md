@@ -25,3 +25,6 @@ This may take a few minutes.  After these are installed, try out R as a calculat
 > [1] 9  
 
 Notice that the response comes on the next line.  
+
+There is a file in the repository called test.R.  Open the file in RStudio or copy it to a new R script file.  You can run the code line by line by clicking the "run" button on the top right of the new script window.  
+
