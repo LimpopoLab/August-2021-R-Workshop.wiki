@@ -5,7 +5,7 @@ R is a great program with lots of flexibility.  It can be used as a standalone p
 Watch the installation on [YouTube](https://youtu.be/8dL-y_1p3Kw).
 
 # Download and Install R
-Visit the [CRAN](https://cloud.r-project.org) site to download R from a nearby server.  Under *Download and Install R*, you will select your operating system (linux, MacOS, or Windows).  This is where your selections change slightly.  
+Visit the [CRAN](https://cloud.r-project.org) site to download R from a nearby server [Mirror at Carnegie Mellon University](http://lib.stat.cmu.edu/R/CRAN/).  Under *Download and Install R*, you will select your operating system (linux, MacOS, or Windows).  This is where your selections change slightly.  
 
 MacOS: We recommend the latest stable release of R that is compatible with your computer and operating system version.  Please note that there are now different versions for Intel processors and Apple silicon processors.  This will be in a .pkg file that you will download and open.  You may have to change your security settings under system preferences, security and privacy, to open the download.  
 
